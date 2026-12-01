@@ -1,32 +1,32 @@
 {
     "$schema": "https://raw.githubusercontent.com/molanp/BingHomepageQuizData/refs/heads/main/schema.json",
-    "date": "2026/11/30",
+    "date": "2026/12/01",
     "result": [
         {
-            "question": "哪个半岛有奎朗山滑坡？",
-            "answer": "B. 特罗特尼什",
+            "question": "哪种适应性帮助帝企鹅抵御南极严寒？",
+            "answer": "B. 厚脂层",
             "choices": {
-                "A. 斯利特": 301,
-                "B. 特罗特尼什": 390,
-                "C. 杜里尼什": 133
+                "A. 长腿": 2768,
+                "B. 厚脂层": 11179,
+                "C. 大喙": 670
             }
         },
         {
-            "question": "Quiraing这个名字源自哪种语言？",
-            "answer": "C. 古诺尔斯语",
+            "question": "帝企鹅在严冬中如何互相取暖？",
+            "answer": "C. 聚在一起",
             "choices": {
-                "A. 拉丁语": 168,
-                "C. 古诺尔斯语": 218,
-                "B. 苏格兰盖尔语": 300
+                "C. 聚在一起": 8704,
+                "B. 挖掘洞穴": 1366,
+                "A. 筑巢": 822
             }
         },
         {
-            "question": "为何农民将牛藏于奎雷恩地形中？",
-            "answer": "C. 维京袭击",
+            "question": "对帝企鹅繁殖威胁最大的因素是什么？",
+            "answer": "C. 海冰消失",
             "choices": {
-                "B. 严寒冬季": 240,
-                "C. 维京袭击": 254,
-                "A. 饥荒": 163
+                "C. 海冰消失": 8067,
+                "B. 捕食者袭击": 1411,
+                "A. 人类捕猎": 1193
             }
         }
     ]
