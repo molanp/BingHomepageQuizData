@@ -1,0 +1,35 @@
+{
+    "$schema": "https://raw.githubusercontent.com/molanp/BingHomepageQuizData/refs/heads/main/schema.json",
+    "date": "2026/12/02",
+    "result": [
+        {
+            "question": "哪种材料赋予瓦莱塔蜂蜜般的色调？",
+            "answer": "C. 石灰岩",
+            "choices": {
+                "B. 砂岩": 3352,
+                "A. 花岗岩": 4351,
+                "C. 石灰岩": 2514
+            }
+        },
+        {
+            "question": "哪个宗教修会创建了瓦莱塔市？",
+            "answer": "C. 医院骑士团",
+            "choices": {
+                "B. 圣殿骑士": 3124,
+                "C. 医院骑士团": 2357,
+                "A. 方济会": 2526,
+                "方济会": 1
+            }
+        },
+        {
+            "question": "哪一个骑士团在奥斯曼围攻后建造了瓦莱塔城？",
+            "answer": "B. 圣约翰骑士",
+            "choices": {
+                "C. 圣殿骑士": 2426,
+                "A. 条顿骑士团": 1642,
+                "B. 圣约翰骑士": 3441,
+                "圣殿骑士": 1
+            }
+        }
+    ]
+}
