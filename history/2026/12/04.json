@@ -1,0 +1,33 @@
+{
+    "$schema": "https://raw.githubusercontent.com/molanp/BingHomepageQuizData/refs/heads/main/schema.json",
+    "date": "2026/12/04",
+    "result": [
+        {
+            "question": "哪种特征帮助猎豹快速转向？",
+            "answer": "C. 长尾",
+            "choices": {
+                "B. 短耳": 137,
+                "A. 浓密鬃毛": 181,
+                "C. 长尾": 284
+            }
+        },
+        {
+            "question": "猎豹主要如何彼此交流？",
+            "answer": "C. 啁啾声",
+            "choices": {
+                "B. 吠叫": 190,
+                "C. 啁啾声": 268,
+                "A. 吹口哨": 42
+            }
+        },
+        {
+            "question": "野生猎豹生存面临的主要威胁是什么？",
+            "answer": "B. 栖息地丧失",
+            "choices": {
+                "B. 栖息地丧失": 331,
+                "C. 寒冷气候": 97,
+                "A. 海平面上升": 73
+            }
+        }
+    ]
+}
