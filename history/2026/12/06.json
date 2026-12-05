@@ -1,0 +1,33 @@
+{
+    "$schema": "https://raw.githubusercontent.com/molanp/BingHomepageQuizData/refs/heads/main/schema.json",
+    "date": "2026/12/06",
+    "result": [
+        {
+            "question": "渔人堡俯瞰的是哪条河流？",
+            "answer": "A. 多瑙河",
+            "choices": {
+                "A. 多瑙河": 1105,
+                "B. 塞纳河": 498,
+                "C. 莱茵河": 289
+            }
+        },
+        {
+            "question": "渔人堡位于哪个历史街区？",
+            "answer": "A. 布达城堡区",
+            "choices": {
+                "A. 布达城堡区": 755,
+                "C. 老城区": 195,
+                "B. 城堡山区": 345
+            }
+        },
+        {
+            "question": "渔人堡的七座塔象征着什么？",
+            "answer": "B. 马扎尔酋长",
+            "choices": {
+                "C. 奥斯曼领导人": 320,
+                "A. 匈牙利国王": 471,
+                "B. 马扎尔酋长": 468
+            }
+        }
+    ]
+}
