@@ -1,32 +1,32 @@
 {
     "$schema": "https://raw.githubusercontent.com/molanp/BingHomepageQuizData/refs/heads/main/schema.json",
-    "date": "2026/12/06",
+    "date": "2026/12/07",
     "result": [
         {
-            "question": "渔人堡俯瞰的是哪条河流？",
-            "answer": "A. 多瑙河",
+            "question": "哪座山脉是喀纳斯冬季景色的所在地？",
+            "answer": "B. 阿尔泰山",
             "choices": {
-                "A. 多瑙河": 1105,
-                "B. 塞纳河": 498,
-                "C. 莱茵河": 289
+                "C. 天山": 129,
+                "A. 喜马拉雅山": 348,
+                "B. 阿尔泰山": 433
             }
         },
         {
-            "question": "渔人堡位于哪个历史街区？",
-            "answer": "A. 布达城堡区",
+            "question": "哪种树种被描述为在喀纳斯的雪坡上成排生长？",
+            "answer": "A. 云杉",
             "choices": {
-                "A. 布达城堡区": 755,
-                "C. 老城区": 195,
-                "B. 城堡山区": 345
+                "A. 云杉": 361,
+                "B. 松树": 190,
+                "C. 桦树": 94
             }
         },
         {
-            "question": "渔人堡的七座塔象征着什么？",
-            "answer": "B. 马扎尔酋长",
+            "question": "北方中国家庭常见的冬季习俗是什么？",
+            "answer": "A. 肉类保存",
             "choices": {
-                "C. 奥斯曼领导人": 320,
-                "A. 匈牙利国王": 471,
-                "B. 马扎尔酋长": 468
+                "A. 肉类保存": 470,
+                "C. 草药干燥": 50,
+                "B. 泡茶": 98
             }
         }
     ]
