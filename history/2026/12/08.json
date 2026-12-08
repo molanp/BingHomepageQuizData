@@ -1,0 +1,36 @@
+{
+    "$schema": "https://raw.githubusercontent.com/molanp/BingHomepageQuizData/refs/heads/main/schema.json",
+    "date": "2026/12/08",
+    "result": [
+        {
+            "question": "哪个芬兰地区位于北极圈以北？",
+            "answer": "C. 拉普兰",
+            "choices": {
+                "C. 拉普兰": 4497,
+                "A. 萨塔昆塔": 4893,
+                "B. 卡累利阿": 2514,
+                "卡累利阿": 1,
+                "萨塔昆塔": 1,
+                "拉普兰": 1
+            }
+        },
+        {
+            "question": "芬兰森林上空绚丽极光的成因是什么？",
+            "answer": "B. 太阳粒子",
+            "choices": {
+                "B. 太阳粒子": 6091,
+                "A. 火山灰": 1269,
+                "C. 月光": 792
+            }
+        },
+        {
+            "question": "哪种树象征性地与拉普兰的冬季相关？",
+            "answer": "A. 圣诞树",
+            "choices": {
+                "A. 圣诞树": 4661,
+                "C. 橄榄树": 861,
+                "B. 桦树": 2433
+            }
+        }
+    ]
+}
