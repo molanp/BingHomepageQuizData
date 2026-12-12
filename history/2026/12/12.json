@@ -1,0 +1,42 @@
+{
+    "$schema": "https://raw.githubusercontent.com/molanp/BingHomepageQuizData/refs/heads/main/schema.json",
+    "date": "2026/12/12",
+    "result": [
+        {
+            "question": "一品红的哪部分看起来像红色花瓣？",
+            "answer": "B. 苞片",
+            "choices": {
+                "A. 萼片": 5877,
+                "B. 苞片": 5165,
+                "C. 叶柄": 1230,
+                "苞片": 107,
+                "萼片": 90,
+                "叶柄": 24
+            }
+        },
+        {
+            "question": "一品红原产于哪个地区？",
+            "answer": "C. 墨西哥",
+            "choices": {
+                "B. 秘鲁": 3020,
+                "A. 巴西": 2109,
+                "C. 墨西哥": 3452,
+                "秘鲁": 51,
+                "墨西哥": 69,
+                "巴西": 32
+            }
+        },
+        {
+            "question": "在墨西哥，圣诞红被称为何？",
+            "answer": "C. Flor de Nochebuena",
+            "choices": {
+                "C. Flor de Nochebuena": 3670,
+                "B. Rosa de Navidad": 2661,
+                "A. Flor del Sol": 1847,
+                "Rosa de Navidad": 44,
+                "Flor de Nochebuena": 74,
+                "Flor del Sol": 27
+            }
+        }
+    ]
+}
