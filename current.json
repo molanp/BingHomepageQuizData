@@ -1,41 +1,41 @@
 {
     "$schema": "https://raw.githubusercontent.com/molanp/BingHomepageQuizData/refs/heads/main/schema.json",
-    "date": "2026/12/12",
+    "date": "2026/12/13",
     "result": [
         {
-            "question": "一品红的哪部分看起来像红色花瓣？",
-            "answer": "B. 苞片",
+            "question": "冰岛马能轻松穿越哪些地形？",
+            "answer": "C. 冰川河流",
             "choices": {
-                "A. 萼片": 5877,
-                "B. 苞片": 5165,
-                "C. 叶柄": 1230,
-                "苞片": 107,
-                "萼片": 90,
-                "叶柄": 24
+                "C. 冰川河流": 2577,
+                "A. 珊瑚礁": 1172,
+                "B. 沙漠": 687,
+                "珊瑚礁": 22,
+                "沙漠": 21,
+                "冰川河流": 86
             }
         },
         {
-            "question": "一品红原产于哪个地区？",
-            "answer": "C. 墨西哥",
+            "question": "哪一古代民族最先将冰岛马带到冰岛？",
+            "answer": "C. 维京人",
             "choices": {
-                "B. 秘鲁": 3020,
-                "A. 巴西": 2109,
-                "C. 墨西哥": 3452,
-                "秘鲁": 51,
-                "墨西哥": 69,
-                "巴西": 32
+                "C. 维京人": 2499,
+                "A. 罗马人": 679,
+                "B. 蒙古人": 677,
+                "维京人": 63,
+                "蒙古人": 26,
+                "罗马人": 6
             }
         },
         {
-            "question": "在墨西哥，圣诞红被称为何？",
-            "answer": "C. Flor de Nochebuena",
+            "question": "为何冰岛马被禁止返回冰岛？",
+            "answer": "B. 疾病风险",
             "choices": {
-                "C. Flor de Nochebuena": 3670,
-                "B. Rosa de Navidad": 2661,
-                "A. Flor del Sol": 1847,
-                "Rosa de Navidad": 44,
-                "Flor de Nochebuena": 74,
-                "Flor del Sol": 27
+                "B. 疾病风险": 1668,
+                "C. 气候变化": 1339,
+                "A. 缺乏牧场": 792,
+                "缺乏牧场": 13,
+                "疾病风险": 50,
+                "气候变化": 39
             }
         }
     ]
