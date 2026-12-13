@@ -6,36 +6,36 @@
             "question": "一品红的哪部分看起来像红色花瓣？",
             "answer": "B. 苞片",
             "choices": {
-                "A. 萼片": 5877,
-                "B. 苞片": 5165,
-                "C. 叶柄": 1230,
-                "苞片": 107,
-                "萼片": 90,
-                "叶柄": 24
+                "A. 萼片": 9208,
+                "B. 苞片": 8063,
+                "C. 叶柄": 1971,
+                "苞片": 174,
+                "萼片": 139,
+                "叶柄": 42
             }
         },
         {
             "question": "一品红原产于哪个地区？",
             "answer": "C. 墨西哥",
             "choices": {
-                "B. 秘鲁": 3020,
-                "A. 巴西": 2109,
-                "C. 墨西哥": 3452,
-                "秘鲁": 51,
-                "墨西哥": 69,
-                "巴西": 32
+                "B. 秘鲁": 4821,
+                "A. 巴西": 3353,
+                "C. 墨西哥": 5282,
+                "秘鲁": 72,
+                "墨西哥": 101,
+                "巴西": 52
             }
         },
         {
             "question": "在墨西哥，圣诞红被称为何？",
             "answer": "C. Flor de Nochebuena",
             "choices": {
-                "C. Flor de Nochebuena": 3670,
-                "B. Rosa de Navidad": 2661,
-                "A. Flor del Sol": 1847,
-                "Rosa de Navidad": 44,
-                "Flor de Nochebuena": 74,
-                "Flor del Sol": 27
+                "C. Flor de Nochebuena": 5641,
+                "B. Rosa de Navidad": 4200,
+                "A. Flor del Sol": 2948,
+                "Rosa de Navidad": 70,
+                "Flor de Nochebuena": 100,
+                "Flor del Sol": 45
             }
         }
     ]
