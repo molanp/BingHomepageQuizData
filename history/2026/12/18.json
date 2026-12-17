@@ -1,0 +1,33 @@
+{
+    "$schema": "https://raw.githubusercontent.com/molanp/BingHomepageQuizData/refs/heads/main/schema.json",
+    "date": "2026/12/18",
+    "result": [
+        {
+            "question": "波尔托韦内雷圣彼得教堂俯瞰的是哪片海域？",
+            "answer": "B. 利古里亚海",
+            "choices": {
+                "C. 第勒尼安海": 67,
+                "A. 亚得里亚海": 263,
+                "B. 利古里亚海": 200
+            }
+        },
+        {
+            "question": "哪座城堡守护着波尔托韦内雷村庄？",
+            "answer": "C. 多利亚城堡",
+            "choices": {
+                "C. 多利亚城堡": 179,
+                "B. 维斯康蒂城堡": 153,
+                "A. 斯福尔扎城堡": 107
+            }
+        },
+        {
+            "question": "波尔图韦内雷附近诗人湾的命名灵感来源是什么？",
+            "answer": "C. 作家",
+            "choices": {
+                "A. 水手": 140,
+                "B. 商人": 85,
+                "C. 作家": 186
+            }
+        }
+    ]
+}
