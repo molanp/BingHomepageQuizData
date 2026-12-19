@@ -1,0 +1,33 @@
+{
+    "$schema": "https://raw.githubusercontent.com/molanp/BingHomepageQuizData/refs/heads/main/schema.json",
+    "date": "2026/12/20",
+    "result": [
+        {
+            "question": "冬季在哈姆诺伊可能出现的自然现象是什么？",
+            "answer": "A. 北极光",
+            "choices": {
+                "A. 北极光": 987,
+                "C. 火山喷发": 109,
+                "B. 流星雨": 237
+            }
+        },
+        {
+            "question": "哪种传统建筑照亮了哈姆诺伊的海岸线？",
+            "answer": "A. 渔民小屋",
+            "choices": {
+                "B. 灯塔": 422,
+                "A. 渔民小屋": 418,
+                "C. 市政厅": 60
+            }
+        },
+        {
+            "question": "在哈姆诺极夜期间，太阳的位置如何描述？",
+            "answer": "B. 地平线下",
+            "choices": {
+                "B. 地平线下": 441,
+                "C. 在天顶": 160,
+                "A. 地平线上方": 263
+            }
+        }
+    ]
+}
