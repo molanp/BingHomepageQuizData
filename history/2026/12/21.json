@@ -1,0 +1,33 @@
+{
+    "$schema": "https://raw.githubusercontent.com/molanp/BingHomepageQuizData/refs/heads/main/schema.json",
+    "date": "2026/12/21",
+    "result": [
+        {
+            "question": "班夫国家公园的梦莲湖位于哪个国家？",
+            "answer": "C. 加拿大",
+            "choices": {
+                "B. 美国": 98,
+                "C. 加拿大": 160,
+                "A. 瑞士": 273
+            }
+        },
+        {
+            "question": "梦莲湖位于加拿大的哪个国家公园？",
+            "answer": "C. 班夫国家公园",
+            "choices": {
+                "C. 班夫国家公园": 226,
+                "B. 幽鹤国家公园": 85,
+                "A. 贾斯珀国家公园": 66
+            }
+        },
+        {
+            "question": "班夫国家公园的梦莲湖坐落于哪座山谷？",
+            "answer": "B. 十峰谷",
+            "choices": {
+                "B. 十峰谷": 145,
+                "A. 幽鹤谷": 105,
+                "C. 玛琳谷": 102
+            }
+        }
+    ]
+}
