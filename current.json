@@ -1,32 +1,32 @@
 {
     "$schema": "https://raw.githubusercontent.com/molanp/BingHomepageQuizData/refs/heads/main/schema.json",
-    "date": "2026/12/21",
+    "date": "2026/12/22",
     "result": [
         {
-            "question": "班夫国家公园的梦莲湖位于哪个国家？",
-            "answer": "C. 加拿大",
+            "question": "哪个湖的东岸与南湖岛相连？",
+            "answer": "C. 昆明湖",
             "choices": {
-                "B. 美国": 98,
-                "C. 加拿大": 160,
-                "A. 瑞士": 273
+                "C. 昆明湖": 318,
+                "A. 鄱阳湖": 383,
+                "B. 西湖": 220
             }
         },
         {
-            "question": "梦莲湖位于加拿大的哪个国家公园？",
-            "answer": "C. 班夫国家公园",
+            "question": "栏杆上石狮的装饰材料是什么？",
+            "answer": "A. 大理石",
             "choices": {
-                "C. 班夫国家公园": 226,
-                "B. 幽鹤国家公园": 85,
-                "A. 贾斯珀国家公园": 66
+                "A. 大理石": 360,
+                "C. 玄武岩": 162,
+                "B. 蓝石": 114
             }
         },
         {
-            "question": "班夫国家公园的梦莲湖坐落于哪座山谷？",
-            "answer": "B. 十峰谷",
+            "question": "哪一季最适合透过拱门欣赏金色光辉？",
+            "answer": "A. 冬季",
             "choices": {
-                "B. 十峰谷": 145,
-                "A. 幽鹤谷": 105,
-                "C. 玛琳谷": 102
+                "A. 冬季": 310,
+                "B. 春天": 96,
+                "C. 秋季": 205
             }
         }
     ]

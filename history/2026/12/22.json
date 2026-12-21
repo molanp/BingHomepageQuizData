@@ -1,0 +1,33 @@
+{
+    "$schema": "https://raw.githubusercontent.com/molanp/BingHomepageQuizData/refs/heads/main/schema.json",
+    "date": "2026/12/22",
+    "result": [
+        {
+            "question": "哪个湖的东岸与南湖岛相连？",
+            "answer": "C. 昆明湖",
+            "choices": {
+                "C. 昆明湖": 318,
+                "A. 鄱阳湖": 383,
+                "B. 西湖": 220
+            }
+        },
+        {
+            "question": "栏杆上石狮的装饰材料是什么？",
+            "answer": "A. 大理石",
+            "choices": {
+                "A. 大理石": 360,
+                "C. 玄武岩": 162,
+                "B. 蓝石": 114
+            }
+        },
+        {
+            "question": "哪一季最适合透过拱门欣赏金色光辉？",
+            "answer": "A. 冬季",
+            "choices": {
+                "A. 冬季": 310,
+                "B. 春天": 96,
+                "C. 秋季": 205
+            }
+        }
+    ]
+}
