@@ -1,0 +1,33 @@
+{
+    "$schema": "https://raw.githubusercontent.com/molanp/BingHomepageQuizData/refs/heads/main/schema.json",
+    "date": "2026/12/26",
+    "result": [
+        {
+            "question": "哪个国家拥有峰区国家公园？",
+            "answer": "A. 英格兰",
+            "choices": {
+                "A. 英格兰": 426,
+                "B. 苏格兰": 150,
+                "C. 威尔士": 56
+            }
+        },
+        {
+            "question": "峰区国家公园常见的地形有哪些？",
+            "answer": "C. 山丘",
+            "choices": {
+                "C. 山丘": 301,
+                "A. 沼泽": 108,
+                "B. 沙漠": 82
+            }
+        },
+        {
+            "question": "拳击日的起源与哪种传统有关？",
+            "answer": "B. 礼品盒",
+            "choices": {
+                "C. 街头集市": 184,
+                "A. 赛马": 112,
+                "B. 礼品盒": 184
+            }
+        }
+    ]
+}
