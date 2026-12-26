@@ -1,32 +1,32 @@
 {
     "$schema": "https://raw.githubusercontent.com/molanp/BingHomepageQuizData/refs/heads/main/schema.json",
-    "date": "2026/12/26",
+    "date": "2026/12/27",
     "result": [
         {
-            "question": "哪个国家拥有峰区国家公园？",
-            "answer": "A. 英格兰",
+            "question": "伊卢利萨特常见的自然奇观是什么？",
+            "answer": "A. 北极光",
             "choices": {
-                "A. 英格兰": 426,
-                "B. 苏格兰": 150,
-                "C. 威尔士": 56
+                "C. 极地平流层": 200,
+                "B. 午夜阳光": 273,
+                "A. 北极光": 775
             }
         },
         {
-            "question": "峰区国家公园常见的地形有哪些？",
-            "answer": "C. 山丘",
+            "question": "伊卢利萨特因何自然景观适合观赏极光？",
+            "answer": "A. 冰峡湾",
             "choices": {
-                "C. 山丘": 301,
-                "A. 沼泽": 108,
-                "B. 沙漠": 82
+                "A. 冰峡湾": 601,
+                "B. 火山": 141,
+                "C. 沙漠": 57
             }
         },
         {
-            "question": "拳击日的起源与哪种传统有关？",
-            "answer": "B. 礼品盒",
+            "question": "伊卢利萨特附近哪座冰川最活跃？",
+            "answer": "C. 瑟尔梅克库亚勒克",
             "choices": {
-                "C. 街头集市": 184,
-                "A. 赛马": 112,
-                "B. 礼品盒": 184
+                "C. 瑟尔梅克库亚勒克": 376,
+                "A. 康格鲁斯瓦克": 261,
+                "B. 塞米利克": 148
             }
         }
     ]
