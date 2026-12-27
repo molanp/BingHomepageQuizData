@@ -1,0 +1,33 @@
+{
+    "$schema": "https://raw.githubusercontent.com/molanp/BingHomepageQuizData/refs/heads/main/schema.json",
+    "date": "2026/12/28",
+    "result": [
+        {
+            "question": "萨斯巴胡神庙雕塑使用何种石材制作？",
+            "answer": "A. 砂岩",
+            "choices": {
+                "C. 石灰岩": 73,
+                "A. 砂岩": 236,
+                "B. 花岗岩": 204
+            }
+        },
+        {
+            "question": "萨斯巴胡庙属于哪个历史建筑群？",
+            "answer": "B. 瓜廖尔堡",
+            "choices": {
+                "A. 梅兰加尔堡": 149,
+                "B. 瓜廖尔堡": 200,
+                "C. 红堡": 71
+            }
+        },
+        {
+            "question": "哪个印度邦拥有瓜廖尔堡高原？",
+            "answer": "B. 中央邦",
+            "choices": {
+                "A. 拉贾斯坦邦": 121,
+                "B. 中央邦": 190,
+                "C. 北方邦": 96
+            }
+        }
+    ]
+}
