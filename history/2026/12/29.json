@@ -1,0 +1,34 @@
+{
+    "$schema": "https://raw.githubusercontent.com/molanp/BingHomepageQuizData/refs/heads/main/schema.json",
+    "date": "2026/12/29",
+    "result": [
+        {
+            "question": "哪个岛屿拥有壮丽的巧克力山？",
+            "answer": "C. 薄荷岛",
+            "choices": {
+                "C. 薄荷岛": 1608,
+                "A. 宿务": 946,
+                "B. 吕宋": 960,
+                "薄荷岛": 1
+            }
+        },
+        {
+            "question": "巧克力山的基础由哪种矿物构成？",
+            "answer": "A. 石灰岩",
+            "choices": {
+                "A. 石灰岩": 1301,
+                "B. 花岗岩": 593,
+                "C. 砂岩": 697
+            }
+        },
+        {
+            "question": "是什么导致山坡上的草变成棕色？",
+            "answer": "A. 旱季",
+            "choices": {
+                "C. 火山灰": 1013,
+                "A. 旱季": 1030,
+                "B. 海风": 464
+            }
+        }
+    ]
+}

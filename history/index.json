@@ -1,6 +1,6 @@
 {
     "$schema": "https://raw.githubusercontent.com/molanp/BingHomepageQuizData/refs/heads/main/index_schema.json",
-    "time": 1798406223.2334886,
+    "time": 1798505624.2041118,
     "data": {
         "2025/08/19": "/history/2025/08/19.json",
         "2025/08/20": "/history/2025/08/20.json",
@@ -477,6 +477,7 @@
         "2026/12/25": "/history/2026/12/25.json",
         "2026/12/26": "/history/2026/12/26.json",
         "2026/12/27": "/history/2026/12/27.json",
-        "2026/12/28": "/history/2026/12/28.json"
+        "2026/12/28": "/history/2026/12/28.json",
+        "2026/12/29": "/history/2026/12/29.json"
     }
 }

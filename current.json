@@ -1,32 +1,33 @@
 {
     "$schema": "https://raw.githubusercontent.com/molanp/BingHomepageQuizData/refs/heads/main/schema.json",
-    "date": "2026/12/28",
+    "date": "2026/12/29",
     "result": [
         {
-            "question": "萨斯巴胡神庙雕塑使用何种石材制作？",
-            "answer": "A. 砂岩",
+            "question": "哪个岛屿拥有壮丽的巧克力山？",
+            "answer": "C. 薄荷岛",
             "choices": {
-                "C. 石灰岩": 73,
-                "A. 砂岩": 236,
-                "B. 花岗岩": 204
+                "C. 薄荷岛": 1608,
+                "A. 宿务": 946,
+                "B. 吕宋": 960,
+                "薄荷岛": 1
             }
         },
         {
-            "question": "萨斯巴胡庙属于哪个历史建筑群？",
-            "answer": "B. 瓜廖尔堡",
+            "question": "巧克力山的基础由哪种矿物构成？",
+            "answer": "A. 石灰岩",
             "choices": {
-                "A. 梅兰加尔堡": 149,
-                "B. 瓜廖尔堡": 200,
-                "C. 红堡": 71
+                "A. 石灰岩": 1301,
+                "B. 花岗岩": 593,
+                "C. 砂岩": 697
             }
         },
         {
-            "question": "哪个印度邦拥有瓜廖尔堡高原？",
-            "answer": "B. 中央邦",
+            "question": "是什么导致山坡上的草变成棕色？",
+            "answer": "A. 旱季",
             "choices": {
-                "A. 拉贾斯坦邦": 121,
-                "B. 中央邦": 190,
-                "C. 北方邦": 96
+                "C. 火山灰": 1013,
+                "A. 旱季": 1030,
+                "B. 海风": 464
             }
         }
     ]
