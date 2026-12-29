@@ -1,0 +1,24 @@
+{
+    "$schema": "https://raw.githubusercontent.com/molanp/BingHomepageQuizData/refs/heads/main/schema.json",
+    "date": "2026/12/30",
+    "result": [
+        {
+            "question": "卡拉乔城堡位于意大利哪个省？",
+            "answer": "A. 拉奎拉",
+            "choices": {
+                "B. 佩鲁贾": 351,
+                "A. 拉奎拉": 668,
+                "C. 特伦托": 247
+            }
+        },
+        {
+            "question": "卡拉斯乔城堡最初结构可能建作何用途？",
+            "answer": "A. 瞭望塔",
+            "choices": {
+                "C. 小教堂": 122,
+                "A. 瞭望塔": 484,
+                "B. 军营": 247
+            }
+        }
+    ]
+}
