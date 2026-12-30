@@ -1,0 +1,33 @@
+{
+    "$schema": "https://raw.githubusercontent.com/molanp/BingHomepageQuizData/refs/heads/main/schema.json",
+    "date": "2026/12/31",
+    "result": [
+        {
+            "question": "伦敦哪处地标的钟声会为新年烟花鸣响？",
+            "answer": "B. 大本钟",
+            "choices": {
+                "B. 大本钟": 815,
+                "A. 塔桥": 302,
+                "C. 圣保罗大教堂": 152
+            }
+        },
+        {
+            "question": "伦敦新年庆典中常唱的经典歌曲是什么？",
+            "answer": "A. 友谊长存",
+            "choices": {
+                "A. 友谊长存": 520,
+                "B. 上帝保佑国王": 426,
+                "C. 统治吧，不列颠": 148
+            }
+        },
+        {
+            "question": "伦敦新年时，大本钟的钟声伴随什么？",
+            "answer": "B. 烟花",
+            "choices": {
+                "B. 烟花": 685,
+                "C. 灯光秀": 170,
+                "A. 游行": 197
+            }
+        }
+    ]
+}
