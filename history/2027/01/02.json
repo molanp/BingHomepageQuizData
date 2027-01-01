@@ -1,0 +1,33 @@
+{
+    "$schema": "https://raw.githubusercontent.com/molanp/BingHomepageQuizData/refs/heads/main/schema.json",
+    "date": "2027/01/02",
+    "result": [
+        {
+            "question": "白朗山脉位于哪个山系？",
+            "answer": "B. 阿尔卑斯山",
+            "choices": {
+                "A. 比利牛斯山": 424,
+                "B. 阿尔卑斯山": 644,
+                "C. 喀尔巴阡山脉": 225
+            }
+        },
+        {
+            "question": "哪些国家共享勃朗峰山脉？",
+            "answer": "A. 法国与意大利",
+            "choices": {
+                "A. 法国与意大利": 461,
+                "B. 意大利与奥地利": 312,
+                "C. 法国与西班牙": 132
+            }
+        },
+        {
+            "question": "哪种活动可欣赏勃朗峰山脉景色？",
+            "answer": "C. 缆车",
+            "choices": {
+                "A. 骑马": 184,
+                "C. 缆车": 513,
+                "B. 狩猎": 138
+            }
+        }
+    ]
+}
